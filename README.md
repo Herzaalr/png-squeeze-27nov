@@ -24,7 +24,7 @@ Reads `/input/<id>/image.png` for `i001`..`i008` (1280×720 RGBA screenshots) an
 
 | | score |
 |---|---|
-| this entry | **752,616** |
+| this entry | **750,870** |
 | house baseline (fixed-paeth) | 420,399 |
 
 8/8 instances answered, deterministic (L1 regrade reproduced byte for byte), ~49 s wall for the whole set (limit 60 s).
